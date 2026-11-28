@@ -90,7 +90,5 @@
 # Move write.
 # If nums2 still has remaining elements,
 # copy them into nums1.
-# Time Complexity:O(m + n)
-# Space Complexity:O(1)
-
-
+# Time Complexity: O(m + n)
+# Space Complexity: O(1)
