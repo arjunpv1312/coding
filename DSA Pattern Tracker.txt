@@ -1,0 +1,24 @@
+DSA Pattern Tracker
+
+
+1.Two Sum → Hash Map
+
+2.Contains Duplicate → Set
+
+3.Valid Anagram → Frequency Count
+
+4.Best Time To Buy And Sell Stock → Min/Max Tracking
+
+5.Product Of Array Except Self → Prefix/Suffix
+
+6.Maximum Subarray → Kadane's Algorithm
+
+7.Valid Palindrome → Two Pointers
+
+8.Longest Common Prefix → Character-by-character comparison
+
+9.Longest Substring Without Repeating Characters → Sliding Window + HashSet
+
+10.Valid Parentheses → Stack + Dictionary
+
+11. Merge Sorted Array → Two Pointers (Backward Merge)
