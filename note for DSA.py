@@ -50,31 +50,27 @@
 # 🔗🔗Very Important: Constraint Analysis
 # You asked how experts identify algorithms from constraints.
 # Here's the cheat sheet I want you to remember.
-
+# 1. Analyze the constraints on the input size (N).
 # N ≤ 10
 # Plain Text
 # Anything works
 # Even:
 # Plain Text
 # O(n³)
-
-# N ≤ 100
+# 2. N ≤ 100
 # Plain Text
 # O(n²) ✅
 # O(n³) sometimes ✅
-
-# N ≤ 1,000
+# 3. N ≤ 1,000
 # Plain Text
 # O(n²) ✅
 # O(n³) ❌
-
-# N ≤ 100,000
+# 4. N ≤ 100,000
 # Plain Text
 # O(n) ✅
 # O(n log n) ✅
 # O(n²) ❌
-
-# N ≤ 1,000,000
+# 5. N ≤ 1,000,000
 # Plain Text
 # O(n) ✅
 # O(n log n) maybe ✅
