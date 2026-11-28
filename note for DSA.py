@@ -1,0 +1,100 @@
+# Problem: Valid Palindrome
+# Pattern: Two Pointers
+# Time Complexity: O(n)
+# Space Complexity: O(1)
+# Idea:
+# Compare beginning and end.
+# Move towards the center.
+# If any mismatch → False.
+# If all match → True.
+
+
+# Problem:Longest Common Prefix
+# Pattern: Character-by-character comparison
+# Idea:
+# 1. Find shortest string length.
+# 2. Compare characters at the same index.
+# 3. If all strings match, add character.
+# 4. Stop on first mismatch.
+# Time Complexity: O(n × m)
+# n = number of strings
+# m = length of shortest string
+# Space Complexity: O(1) (excluding output string)
+
+
+# Problem:Longest Substring Without Repeating Characters
+# Pattern:Sliding Window + HashSet
+# Idea:
+# Expand window with right pointer.
+# If duplicate appears,
+# shrink window using left pointer.
+# Track maximum length.
+# Time Complexity:O(n)
+# Space Complexity:O(n)
+
+
+# Problem:Valid Parentheses
+# Pattern:Stack + Dictionary
+# Idea:Push opening brackets into stack.
+# When a closing bracket appears:
+#     Check if stack is empty.
+#     Check if top of stack matches.
+#     If not, return False.
+#     Otherwise pop.
+# At the end:
+# Stack must be empty.
+# Time Complexity:O(n)
+# Space Complexity:O(n)
+
+
+# 🔗🔗Very Important: Constraint Analysis
+# You asked how experts identify algorithms from constraints.
+# Here's the cheat sheet I want you to remember.
+
+# N ≤ 10
+# Plain Text
+# Anything works
+# Even:
+# Plain Text
+# O(n³)
+
+# N ≤ 100
+# Plain Text
+# O(n²) ✅
+# O(n³) sometimes ✅
+
+# N ≤ 1,000
+# Plain Text
+# O(n²) ✅
+# O(n³) ❌
+
+# N ≤ 100,000
+# Plain Text
+# O(n) ✅
+# O(n log n) ✅
+# O(n²) ❌
+
+# N ≤ 1,000,000
+# Plain Text
+# O(n) ✅
+# O(n log n) maybe ✅
+# O(n²) impossible ❌
+
+
+# Problem:merge Sorted Array
+# Pattern:Two Pointers (Backward Merge)
+# Idea:
+# Use three pointers:
+# p1 = last valid element in nums1
+# p2 = last element in nums2
+# write = last position in nums1
+# Compare nums1[p1] and nums2[p2].
+# Place the larger value at write.
+# Move the corresponding pointer.
+# Move write.
+# If nums2 still has remaining elements,
+# copy them into nums1.
+# Time Complexity:O(m + n)
+# Space Complexity:O(1)
+
+
