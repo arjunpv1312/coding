@@ -94,3 +94,13 @@
 # Space Complexity: O(1)
 
 
+# Problem: Remove Duplicates from Sorted Array
+# Pattern:Two Pointers
+# Idea: Use a read pointer to scan the array.
+# Use a write pointer to place unique elements.
+# If current element is different from the last unique element:
+#     copy it to write position
+#     move write
+# Return write as the count of unique elements.
+# Time Complexity: O(n)
+# Space Complexity: O(1)
