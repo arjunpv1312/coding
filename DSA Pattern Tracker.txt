@@ -22,3 +22,5 @@ DSA Pattern Tracker
 10.Valid Parentheses → Stack + Dictionary
 
 11. Merge Sorted Array → Two Pointers (Backward Merge)
+
+12. Remove Duplicates from Sorted Array → Two Pointers
