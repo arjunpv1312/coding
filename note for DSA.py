@@ -106,3 +106,18 @@
 # Space Complexity: O(1)
 
 
+# Problem: Remove Duplicates from Sorted Array II
+# Pattern: Two Pointers
+# Idea:
+# Allow at most 2 occurrences.
+# Keep first two elements.
+# For each new element:
+#     Compare with nums[write-2]
+#     If different:
+#         keep it
+#         move write
+#     If same:
+#         skip it
+# Return write.
+# Time Complexity: O(n)
+# Space Complexity: O(1)

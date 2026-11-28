@@ -24,3 +24,5 @@ DSA Pattern Tracker
 11. Merge Sorted Array → Two Pointers (Backward Merge)
 
 12. Remove Duplicates from Sorted Array → Two Pointers
+
+13. Remove Duplicates from Sorted Array II → Two Pointers
