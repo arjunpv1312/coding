@@ -121,3 +121,21 @@
 # Return write.
 # Time Complexity: O(n)
 # Space Complexity: O(1)
+
+
+# Problem: Majority Element
+# Pattern: Boyer-Moore Voting Algorithm
+# Idea:
+# Maintain a candidate and a count.
+# If count becomes 0:
+#     Choose current element as candidate.
+# If current element equals candidate:
+#     Increase count.
+# Otherwise:
+#     Decrease count.
+# At the end:
+#     Candidate is the majority element.
+# Time Complexity: O(n)
+# Space Complexity: O(1)
+
+
