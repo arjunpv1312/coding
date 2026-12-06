@@ -23,24 +23,3 @@ Needs Improvement:
 Resource:
 - YouTube videos (Self-study)
 
-2. Embeddings
-
-Status: 🔄 In Progress
-
-Current Score: 5/10
-
-Learned:
-- Embedding basics
-- Numerical representation
-- Vector representation
-- Basic RAG connection
-
-Needs Improvement:
-- Similarity Search
-- Cosine Similarity
-- Embedding Model vs LLM
-- Similar Embeddings
-- Vector Search
-
-Resource:
-- To Study
