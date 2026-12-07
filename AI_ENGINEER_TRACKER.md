@@ -38,3 +38,5 @@ Resource:
 - AssemblyAI
 - YouTube Notes
 - Copilot Discussions
+
+
