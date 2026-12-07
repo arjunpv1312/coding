@@ -27,3 +27,7 @@ DSA Pattern Tracker
 
 13. Remove Duplicates from Sorted Array II → Two Pointers
 
+14. Majority Element → Boyer-Moore Voting Algorithm
+
+15. Rotate Array → Reverse + Two Pointers
+
