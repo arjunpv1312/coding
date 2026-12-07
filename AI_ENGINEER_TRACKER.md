@@ -2,8 +2,7 @@
 
 Status: ✅ Completed (Basic Level)
 
-Round 1 Score: 5.5/10
-Round 2 Score: 7.5/10
+ Final Score: 7.5/10
 
 Learned:
 - Transformer
@@ -16,10 +15,24 @@ Learned:
 - Context Window
 - Transformer vs RNN/LSTM
 
-Needs Improvement:
-- Self-Attention explanation
-- RNN vs Transformer explanation
-
 Resource:
 - YouTube videos (Self-study)
 
+
+2.Embeddings
+
+Status: ✅ Completed
+
+Final Score: 8.2/10
+
+Learned:
+- Embeddings
+- Vector Representation
+- Similarity Search
+- Cosine Similarity
+- Embedding Model
+- Embedding Model vs LLM
+- Why RAG Uses Embeddings
+
+Resource:
+- Self Study (YouTube + Notes)
