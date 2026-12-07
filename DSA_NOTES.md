@@ -162,3 +162,16 @@ If nums[read] != val:
 Return write as the count of remaining elements.
 Time Complexity: O(n)
 Space Complexity: O(1)
+
+
+Problem: Move Zeroes
+Pattern: Two Pointers
+Idea:
+Use a read pointer to scan all elements.
+Use a write pointer to place non-zero elements at the front.
+After placing all non-zero elements,
+fill the remaining positions with zeros.
+Time Complexity: O(n)
+Space Complexity: O(1)
+
+

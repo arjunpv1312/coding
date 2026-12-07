@@ -33,3 +33,5 @@ DSA Pattern Tracker
 
 16. Remove Element → Two Pointers
 
+17. Move Zeroes → Two Pointers
+
