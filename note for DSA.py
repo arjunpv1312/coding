@@ -139,3 +139,12 @@
 # Space Complexity: O(1)
 
 
+# Rotate Array
+# Pattern: Reverse + Two Pointers
+# Idea:Move last k elements to the front.
+# Reverse whole array.
+# Reverse first k elements.
+# Reverse remaining elements.
+# Use a helper reverse function with two pointers.
+# Time Complexity: O(n)
+# Space Complexity: O(1)
