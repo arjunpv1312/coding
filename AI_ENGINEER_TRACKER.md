@@ -35,4 +35,6 @@ Learned:
 - Why RAG Uses Embeddings
 
 Resource:
-- Self Study (YouTube + Notes)
+- AssemblyAI
+- YouTube Notes
+- Copilot Discussions
