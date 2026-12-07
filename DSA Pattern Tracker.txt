@@ -31,3 +31,5 @@ DSA Pattern Tracker
 
 15. Rotate Array → Reverse + Two Pointers
 
+16. Remove Element → Two Pointers
+

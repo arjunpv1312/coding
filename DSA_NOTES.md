@@ -151,3 +151,14 @@ Time Complexity: O(n)
 Space Complexity: O(1)
 
 
+Problem: Remove Element
+Pattern: Two Pointers
+Idea:
+Use a read pointer to scan all elements.
+Use a write pointer to store only valid elements.
+If nums[read] != val:
+    copy nums[read] to nums[write]
+    move write.
+Return write as the count of remaining elements.
+Time Complexity: O(n)
+Space Complexity: O(1)
