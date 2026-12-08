@@ -187,3 +187,22 @@ Repeat until both pointers meet.
 Time Complexity: O(n)
 Space Complexity: O(1)
 
+
+Problem: 3Sum
+Pattern: Sorting + Two Pointers
+Idea:
+Sort the array.
+Fix one element using a loop.
+Use left and right pointers to find the remaining two numbers.
+If total < 0:
+    move left.
+If total > 0:
+    move right.
+If total == 0:
+    store triplet.
+    move both pointers.
+    skip duplicate values.
+Skip duplicate fixed elements.
+Time Complexity: O(n²)
+Space Complexity: O(1)
+
