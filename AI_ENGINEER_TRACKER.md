@@ -59,7 +59,6 @@ Learned:
 - SQL vs Vector Database
 
 Resource:
-- AssemblyAI
 - Copilot Discussions
 - Personal Notes
 
