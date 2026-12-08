@@ -1,4 +1,4 @@
-1. Transformer
+1. Topic: Transformer
 
 Status: ✅ Completed (Basic Level)
 
@@ -19,7 +19,7 @@ Resource:
 - YouTube videos (Self-study)
 
 
-2.Embeddings
+2. Topic: Embeddings
 
 Status: ✅ Completed
 
@@ -40,3 +40,25 @@ Resource:
 - Copilot Discussions
 
 
+3. Topic: Vector Database
+
+Status: ✅ Completed
+
+Final Score: 8.8/10
+
+Learned:
+- Vector Database
+- Similarity Search
+- Cosine Similarity
+- Chunks
+- Metadata
+- Pinecone
+- ChromaDB
+- FAISS
+- Vector Database in RAG
+- SQL vs Vector Database
+
+Resource:
+- AssemblyAI
+- Copilot Discussions
+- Personal Notes
