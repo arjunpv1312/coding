@@ -174,3 +174,16 @@ fill the remaining positions with zeros.
 Time Complexity: O(n)
 Space Complexity: O(1)
 
+
+Problem: Container With Most Water
+Pattern: Two Pointers
+Idea:
+Use two pointers at the ends of the array.
+Calculate the area using:
+min(left_height, right_height) * width.
+Update the maximum area.
+Move the pointer with the smaller height.
+Repeat until both pointers meet.
+Time Complexity: O(n)
+Space Complexity: O(1)
+

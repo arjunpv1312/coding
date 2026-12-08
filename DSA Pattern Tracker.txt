@@ -35,3 +35,5 @@ DSA Pattern Tracker
 
 17. Move Zeroes → Two Pointers
 
+18. Container With Most Water → Two Pointers
+
