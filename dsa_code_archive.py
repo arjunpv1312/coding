@@ -32,7 +32,8 @@ while left < right:
     current_area = min(height[left], height[right]) * width
     max_area = max(current_area, max_area)
 
-    if height[left] < heightleft += 1
+    if height[left] < height[right]:
+        left += 1     
     else:
         right -= 1
 
