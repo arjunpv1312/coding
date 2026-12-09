@@ -63,3 +63,29 @@ Resource:
 - Personal Notes
 
 
+4. Topic: RAG
+
+Status: ✅ Completed
+
+Final Score: 8.8/10
+
+Learned:
+- RAG Pipeline
+- Chunking
+- Chunk Overlap
+- Embeddings
+- Vector Database
+- Similarity Search
+- Hybrid Search
+- Rerankers
+- Metadata Filtering
+- Top-K Retrieval
+- Hallucination Reduction
+- Naive RAG
+- Advanced RAG
+- Fine-Tuning vs RAG
+
+Resource:
+- Personal Notes
+
+
