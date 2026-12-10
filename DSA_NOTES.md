@@ -231,3 +231,17 @@ Time Complexity: O(n)
 Space Complexity: O(1)
 
 
+Problem: Best Time to Buy and Sell Stock
+Pattern: Running Minimum / Greedy
+Idea:
+Maintain the minimum price seen so far.
+For each price:
+    calculate current profit using:
+    current_price - min_price.
+Update the maximum profit if the current profit is larger.
+Update the minimum price whenever a smaller price is found.
+Return the maximum profit.
+Time Complexity: O(n)
+Space Complexity: O(1)
+
+
