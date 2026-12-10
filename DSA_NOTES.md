@@ -207,3 +207,27 @@ Time Complexity: O(n²)
 Space Complexity: O(1)
 
 
+Problem: Trapping Rain Water
+Pattern: Two Pointers
+Idea:
+Use two pointers from both ends.
+Maintain left_max and right_max.
+If height[left] < height[right]:
+    process left side.
+    if height[left] >= left_max:
+        update left_max.
+    else:
+        add left_max - height[left] to water.
+    move left.
+Else:
+    process right side.
+    if height[right] >= right_max:
+        update right_max.
+    else:
+        add right_max - height[right] to water.
+    move right.
+Return total trapped water.
+Time Complexity: O(n)
+Space Complexity: O(1)
+
+
