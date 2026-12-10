@@ -39,3 +39,5 @@ DSA Pattern Tracker
 
 19. 3Sum → Sorting + Two Pointers
 
+20. Trapping Rain Water → Two Pointers
+
