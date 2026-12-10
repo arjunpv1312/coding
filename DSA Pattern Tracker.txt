@@ -41,3 +41,5 @@ DSA Pattern Tracker
 
 20. Trapping Rain Water → Two Pointers
 
+21. Best Time to Buy and Sell Stock → Running Minimum / Greedy
+
