@@ -135,3 +135,29 @@ for price in prices:
 return max_profit
 
 
+# LeetCode 56 - Merge Intervals
+
+intervals.sort()
+
+result = [intervals[0]]
+
+for current in intervals[1:]:
+
+    last = result[-1]
+
+    if current[0] <= last[-1]:
+
+        result[-1][1] = max(
+            result[-1][1],
+            current[1]
+        )
+
+    else:
+
+        result.append([
+            current[0],
+            current[-1]
+        ])
+
+return result
+
