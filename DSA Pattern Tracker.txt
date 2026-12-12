@@ -43,3 +43,4 @@ DSA Pattern Tracker
 
 21. Best Time to Buy and Sell Stock → Running Minimum / Greedy
 
+22. Merge Intervals → Sorting + Intervals
