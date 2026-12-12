@@ -245,3 +245,17 @@ Time Complexity: O(n)
 Space Complexity: O(1)
 
 
+Problem: Merge Intervals
+Pattern: Sorting + Intervals
+Idea:
+Sort the intervals by start time.
+Add the first interval to the result.
+For each remaining interval:
+    Compare it with the last interval in result.
+    If current_start <= last_end:
+        Merge intervals by updating the end value.
+    Else:
+        Append the current interval.
+Return the merged intervals.
+Time Complexity: O(n log n)
+Space Complexity: O(n)
