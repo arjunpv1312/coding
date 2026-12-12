@@ -45,3 +45,5 @@ DSA Pattern Tracker
 
 22. Merge Intervals → Sorting + Intervals
 
+23. Insert Interval → Intervals + Merge Intervals
+
