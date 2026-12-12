@@ -51,27 +51,21 @@ Space Complexity:O(n)
 You asked how experts identify algorithms from constraints.
 Here's the cheat sheet I want you to remember.
 1. Analyze the constraints on the input size (N).
-N ≤ 10
-Plain Text
+N ≤ 10 Plain Text
 Anything works
-Even:
-Plain Text
+Even: Plain Text
 O(n³)
-2. N ≤ 100
-Plain Text
+2. N ≤ 100 Plain Text
 O(n²) ✅
 O(n³) sometimes ✅
-3. N ≤ 1,000
-Plain Text
+3. N ≤ 1,000 Plain Text
 O(n²) ✅
 O(n³) ❌
-4. N ≤ 100,000
-Plain Text
+4. N ≤ 100,000 Plain Text
 O(n) ✅
 O(n log n) ✅
 O(n²) ❌
-5. N ≤ 1,000,000
-Plain Text
+5. N ≤ 1,000,000 Plain Text
 O(n) ✅
 O(n log n) maybe ✅
 O(n²) impossible ❌
