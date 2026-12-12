@@ -254,3 +254,20 @@ Return the merged intervals.
 Time Complexity: O(n log n)
 Space Complexity: O(n)
 
+
+Problem: Insert Interval
+Pattern: Intervals + Merge Intervals
+Idea:
+Traverse all intervals once.
+If the current interval comes completely before the new interval:
+    append the current interval.
+If the current interval comes completely after the new interval:
+    append the new interval.
+    make the current interval the new interval.
+If intervals overlap:
+    merge them by updating the start and end of newInterval.
+After traversal, append the final newInterval.
+Time Complexity: O(n)
+Space Complexity: O(n)
+
+
