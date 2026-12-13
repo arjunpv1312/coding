@@ -51,3 +51,5 @@ DSA Pattern Tracker
 
 25. Minimum Number of Arrows to Burst Balloons → Greedy + Intervals
 
+26. Partition Labels → Greedy + HashMap
+
