@@ -53,3 +53,5 @@ DSA Pattern Tracker
 
 26. Partition Labels → Greedy + HashMap
 
+27. Jump Game → Greedy
+
