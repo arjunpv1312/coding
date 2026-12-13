@@ -235,3 +235,36 @@ for point in points[1:]:
 return arrows
 
 
+# LeetCode 763 - Partition Labels
+
+last_occurrence = {}
+
+for i in range(len(s)):
+    last_occurrence[s[i]] = i
+
+partition_start = 0
+partition_end = 0
+
+result = []
+
+for i in range(len(s)):
+
+    partition_end = max(
+        partition_end,
+        last_occurrence[s[i]]
+    )
+
+    if i == partition_end:
+
+        length = (
+            partition_end
+            - partition_start
+        ) + 1
+
+        result.append(length)
+
+        partition_start = i + 1
+
+return result
+
+
