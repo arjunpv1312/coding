@@ -49,3 +49,5 @@ DSA Pattern Tracker
 
 24. Non-overlapping Intervals → Greedy + Intervals
 
+25. Minimum Number of Arrows to Burst Balloons → Greedy + Intervals
+
