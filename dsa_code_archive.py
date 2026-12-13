@@ -216,3 +216,22 @@ for interval in intervals[1:]:
 return removed
 
 
+# LeetCode 452 - Minimum Number of Arrows to Burst Balloons
+
+points.sort(key=lambda x: x[1])
+
+arrows = 1
+
+arrow_position = points[0][1]
+
+for point in points[1:]:
+
+    if point[0] > arrow_position:
+
+        arrows += 1
+
+        arrow_position = point[1]
+
+return arrows
+
+
