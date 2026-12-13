@@ -286,3 +286,19 @@ Time Complexity: O(n log n)
 Space Complexity: O(1)
 
 
+Problem: Minimum Number of Arrows to Burst Balloons
+Pattern: Greedy + Intervals
+Idea:
+Sort balloons by their ending position.
+Place the first arrow at the end of the first balloon.
+For each next balloon:
+    If its start is greater than the current arrow position:
+        Need a new arrow.
+        Place the arrow at the end of the current balloon.
+    Otherwise:
+        The current arrow bursts it.
+Return the total number of arrows.
+Time Complexity: O(n log n)
+Space Complexity: O(1)
+
+
