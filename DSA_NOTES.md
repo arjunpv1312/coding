@@ -317,3 +317,18 @@ Time Complexity: O(n)
 Space Complexity: O(1)
 
 
+Problem: Jump Game
+Pattern: Greedy
+Idea:
+Maintain the farthest reachable index.
+For each index:
+    If the current index is greater than the farthest reachable index:
+        return False.
+    Update the farthest reachable index using:
+        max(max_reach, i + nums[i]).
+If the traversal completes:
+    return True.
+Time Complexity: O(n)
+Space Complexity: O(1)
+
+
