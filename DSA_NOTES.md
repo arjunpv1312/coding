@@ -302,3 +302,18 @@ Time Complexity: O(n log n)
 Space Complexity: O(1)
 
 
+Problem: Partition Labels
+Pattern: Greedy + HashMap
+Idea:
+Store the last occurrence index of every character.
+Traverse the string while maintaining the current partition end.
+Update partition_end using the farthest last occurrence seen so far.
+When the current index reaches partition_end:
+    close the partition.
+    calculate its length.
+    start a new partition.
+Return all partition lengths.
+Time Complexity: O(n)
+Space Complexity: O(1)
+
+
