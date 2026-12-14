@@ -57,3 +57,5 @@ DSA Pattern Tracker
 
 28. Jump Game II → Greedy
 
+29. Gas Station → Greedy
+
