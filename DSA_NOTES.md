@@ -332,3 +332,17 @@ Time Complexity: O(n)
 Space Complexity: O(1)
 
 
+Problem: Jump Game II
+Pattern: Greedy
+Idea:
+Maintain the current jump range and the farthest reachable index.
+For each index:
+    Update the farthest reachable position.
+    When the current index reaches the end of the current jump range:
+        Increase jump count.
+        Extend the jump range to the farthest reachable position.
+Return the minimum number of jumps needed to reach the last index.
+Time Complexity: O(n)
+Space Complexity: O(1)
+
+
