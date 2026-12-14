@@ -285,3 +285,25 @@ for i in range(len(nums)):
 return True
 
 
+# LeetCode 45 - Jump Game II
+
+jumps = 0
+current_end = 0
+farthest = 0
+
+for i in range(len(nums) - 1):
+
+    farthest = max(
+        farthest,
+        i + nums[i]
+    )
+
+    if i == current_end:
+
+        jumps += 1
+
+        current_end = farthest
+
+return jumps
+
+
