@@ -364,3 +364,25 @@ Time Complexity: O(n)
 Space Complexity: O(1)
 
 
+Problem: Candy
+Pattern: Greedy
+
+Idea:
+Give every child 1 candy initially.
+
+Left → Right:
+If a child has a higher rating than the left neighbour,
+give one more candy than the left neighbour.
+
+Right → Left:
+If a child has a higher rating than the right neighbour,
+ensure it has more candies than the right neighbour.
+Use max() so we do not destroy the work done by the first pass.
+
+Sum all candies and return the total.
+
+Time Complexity: O(n)
+
+Space Complexity: O(n)
+
+
