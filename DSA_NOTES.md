@@ -346,3 +346,21 @@ Time Complexity: O(n)
 Space Complexity: O(1)
 
 
+Problem: Gas Station
+Pattern: Greedy
+Idea:
+Track total gas-cost difference to check if a solution exists.
+Maintain a current tank and a candidate starting station.
+If tank becomes negative:
+    Current start cannot work.
+    Set start = current index + 1.
+    Reset tank to 0.
+After traversal:
+    If total gas-cost difference is negative:
+        return -1.
+    Otherwise:
+        return start.
+Time Complexity: O(n)
+Space Complexity: O(1)
+
+
