@@ -59,3 +59,5 @@ DSA Pattern Tracker
 
 29. Gas Station → Greedy
 
+30. Candy → Greedy
+
