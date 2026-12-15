@@ -386,3 +386,28 @@ Time Complexity: O(n)
 Space Complexity: O(n)
 
 
+Problem: Hand of Straights
+
+Pattern:
+Greedy + HashMap (Counter)
+
+Idea:
+Sort the hand.
+Store the frequency of each card.
+Always start from the smallest available card.
+If a card is still available:
+    Try to create a consecutive group of size groupSize.
+For each required card:
+    If it is missing or its frequency is 0:
+        return False.
+    Otherwise decrease its frequency.
+If all groups are successfully formed:
+    return True.
+
+Time Complexity:
+O(n log n)
+
+Space Complexity:
+O(n)
+
+
