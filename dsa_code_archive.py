@@ -357,3 +357,31 @@ for i in range(n - 2, -1, -1):
 return sum(candy)
 
 
+# LeetCode 846 - Hand of Straights
+
+from collections import Counter
+
+counter = Counter(hand)
+
+hand.sort()
+
+if len(hand) % groupSize != 0:
+    return False
+
+for card in hand:
+
+    if counter[card] > 0:
+
+        for next_card in range(card, card + groupSize):
+
+            if (
+                next_card not in counter
+                or counter[next_card] == 0
+            ):
+                return False
+
+            counter[next_card] -= 1
+
+return True
+
+
