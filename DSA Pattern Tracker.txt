@@ -61,3 +61,5 @@ DSA Pattern Tracker
 
 30. Candy → Greedy
 
+31. Hand of Straights → Greedy + HashMap (Counter)
+
