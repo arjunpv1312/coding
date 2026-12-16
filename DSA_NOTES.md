@@ -408,11 +408,7 @@ If all three target positions are found among valid triplets:
     return True
 Otherwise:
     return False
-
-Time Complexity:
-O(n)
-
-Space Complexity:
-O(1)
+Time Complexity: O(n)
+Space Complexity: O(1)
 
 
