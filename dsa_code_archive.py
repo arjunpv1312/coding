@@ -400,7 +400,8 @@ for triplet in triplets:
 
     for i in range(3):
 
-        if triplet[i] == targetfound.add(i)
+        if triplet[i] == target[i]:
+            found.add(i)
 
 return len(found) == 3
 
