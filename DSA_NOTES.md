@@ -381,10 +381,7 @@ Space Complexity: O(n)
 
 
 Problem: Hand of Straights
-
-Pattern:
-Greedy + HashMap (Counter)
-
+Pattern: Greedy + HashMap (Counter)
 Idea:
 Sort the hand.
 Store the frequency of each card.
@@ -397,19 +394,12 @@ For each required card:
     Otherwise decrease its frequency.
 If all groups are successfully formed:
     return True.
-
-Time Complexity:
-O(n log n)
-
-Space Complexity:
-O(n)
+Time Complexity: O(n log n)
+Space Complexity: O(n)
 
 
 Problem: Merge Triplets to Form Target Triplet
-
-Pattern:
-Greedy
-
+Pattern: Greedy
 Idea:
 Ignore any triplet that exceeds the target in any position.
 A valid triplet can contribute values toward the target.
