@@ -366,23 +366,17 @@ Space Complexity: O(1)
 
 Problem: Candy
 Pattern: Greedy
-
 Idea:
 Give every child 1 candy initially.
-
 Left → Right:
 If a child has a higher rating than the left neighbour,
 give one more candy than the left neighbour.
-
 Right → Left:
 If a child has a higher rating than the right neighbour,
 ensure it has more candies than the right neighbour.
 Use max() so we do not destroy the work done by the first pass.
-
 Sum all candies and return the total.
-
 Time Complexity: O(n)
-
 Space Complexity: O(n)
 
 
@@ -409,5 +403,26 @@ O(n log n)
 
 Space Complexity:
 O(n)
+
+
+Problem: Merge Triplets to Form Target Triplet
+
+Pattern:
+Greedy
+
+Idea:
+Ignore any triplet that exceeds the target in any position.
+A valid triplet can contribute values toward the target.
+Track which target positions (0, 1, 2) have been achieved.
+If all three target positions are found among valid triplets:
+    return True
+Otherwise:
+    return False
+
+Time Complexity:
+O(n)
+
+Space Complexity:
+O(1)
 
 
