@@ -385,3 +385,23 @@ for card in hand:
 return True
 
 
+# LeetCode 1899 - Merge Triplets to Form Target Triplet
+
+found = set()
+
+for triplet in triplets:
+
+    if (
+        triplet[0] > target[0]
+        or triplet[1] > target[1]
+        or triplet[2] > target[2]
+    ):
+        continue
+
+    for i in range(3):
+
+        if triplet[i] == targetfound.add(i)
+
+return len(found) == 3
+
+
