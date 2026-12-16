@@ -63,3 +63,5 @@ DSA Pattern Tracker
 
 31. Hand of Straights → Greedy + HashMap (Counter)
 
+32. Merge Triplets to Form Target Triplet → Greedy
+
