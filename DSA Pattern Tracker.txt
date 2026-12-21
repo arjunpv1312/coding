@@ -65,3 +65,5 @@ DSA Pattern Tracker
 
 32. Merge Triplets to Form Target Triplet → Greedy
 
+33. Valid Parenthesis String → Greedy (Min/Max Open Count)
+
