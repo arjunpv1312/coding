@@ -412,3 +412,23 @@ Time Complexity: O(n)
 Space Complexity: O(1)
 
 
+Problem: Valid Parenthesis String
+Pattern: Greedy (Min/Max Open Count)
+Idea:
+Maintain min_open and max_open.
+For each character:
+    If '(':
+        increase both counts.
+    If ')':
+        decrease both counts.
+    If '*':
+        decrease min_open and increase max_open.
+    If max_open < 0:
+        return False.
+    Keep min_open at least 0.
+At the end:
+    Return True if min_open == 0.
+Time Complexity: O(n)
+Space Complexity: O(1)
+
+
