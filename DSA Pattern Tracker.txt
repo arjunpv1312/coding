@@ -67,3 +67,5 @@ DSA Pattern Tracker
 
 33. Valid Parenthesis String → Greedy (Min/Max Open Count)
 
+34. Boats to Save People → Greedy + Two Pointers
+
