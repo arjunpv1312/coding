@@ -69,3 +69,5 @@ DSA Pattern Tracker
 
 34. Boats to Save People → Greedy + Two Pointers
 
+35. Binary Search → Binary Search
+
