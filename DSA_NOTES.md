@@ -432,3 +432,18 @@ Time Complexity: O(n)
 Space Complexity: O(1)
 
 
+Problem: Boats to Save People
+Pattern: Greedy + Two Pointers
+Idea:
+Sort people by weight.
+Use left and right pointers for the lightest and heaviest people.
+While left <= right:
+    If their combined weight <= limit:
+        Move left forward.
+    Move right backward.
+    Increase boat count.
+Return the minimum number of boats.
+Time Complexity: O(n log n)
+Space Complexity: O(n) worst-case for Python sorting.
+
+
