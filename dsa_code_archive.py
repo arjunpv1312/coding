@@ -462,3 +462,17 @@ while left <= right:
 return -1
 
 
+# LeetCode 35 - Search Insert Position
+
+left = 0
+right = len(nums) - 1
+
+while left <= right:
+    mid = (left + right) // 2
+
+    if target == numsreturn mid
+    elif target < numsright = mid - 1
+    else:
+        left = mid + 1
+
+return left
