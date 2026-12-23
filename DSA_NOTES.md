@@ -463,4 +463,20 @@ If target is not found:
 Time Complexity: O(log n)
 Space Complexity: O(1)
 
+Problem: Search Insert Position
+Pattern: Binary Search
+Idea:
+Use left and right pointers on a sorted array.
+While left <= right:
+    Calculate mid = (left + right) // 2.
+    If nums[mid] == target:
+        return mid.
+    If target < numsMove right to mid - 1.
+    Otherwise:
+        Move left to mid + 1.
+If target is not found:
+    Return left as the insertion position.
+Time Complexity: O(log n)
+Space Complexity: O(1)
+
 
