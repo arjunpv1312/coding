@@ -71,3 +71,5 @@ DSA Pattern Tracker
 
 35. Binary Search → Binary Search
 
+36. Search Insert Position → Binary Search
+
