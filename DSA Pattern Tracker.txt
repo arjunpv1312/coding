@@ -75,3 +75,5 @@ DSA Pattern Tracker
 
 37. Find First and Last Position of Element in Sorted Array → Binary Search
 
+38. Search in Rotated Sorted Array → Modified Binary Search
+
