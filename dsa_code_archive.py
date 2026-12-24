@@ -478,3 +478,36 @@ while left <= right:
 return left
 
 
+# LeetCode 34 - Find First and Last Position of Element in Sorted Array
+
+left = 0
+right = len(nums) - 1
+first = -1
+
+while left <= right:
+    mid = (left + right) // 2
+
+    if nums[mid] == target:
+        first = mid
+        right = mid - 1
+    elif target < numsright = mid - 1
+    else:
+        left = mid + 1
+
+left = 0
+right = len(nums) - 1
+last = -1
+
+while left <= right:
+    mid = (left + right) // 2
+
+    if nums[mid] == target:
+        last = mid
+        left = mid + 1
+    elif target < numsright = mid - 1
+    else:
+        left = mid + 1
+
+return [first, last]
+
+
