@@ -73,3 +73,5 @@ DSA Pattern Tracker
 
 36. Search Insert Position → Binary Search
 
+37. Find First and Last Position of Element in Sorted Array → Binary Search
+
