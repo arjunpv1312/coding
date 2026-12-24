@@ -496,3 +496,23 @@ Time Complexity: O(log n)
 Space Complexity: O(1)
 
 
+Problem: Search in Rotated Sorted Array
+Pattern: Modified Binary Search
+Idea:
+Use left and right pointers.
+Calculate mid and check if nums[mid] equals target.
+Identify which half is sorted.
+If the left half is sorted:
+    Check whether target lies within that half.
+    Move right or left accordingly.
+Otherwise:
+    Check whether target lies within the sorted right half.
+    Move left or right accordingly.
+If target is found:
+    Return its index.
+Otherwise:
+    Return -1.
+Time Complexity: O(log n)
+Space Complexity: O(1)
+
+
