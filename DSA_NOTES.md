@@ -480,3 +480,19 @@ Time Complexity: O(log n)
 Space Complexity: O(1)
 
 
+Problem: Find First and Last Position of Element in Sorted Array
+Pattern: Binary Search
+Idea:
+Perform two binary searches on the sorted array.
+First occurrence:
+    When target is found, save mid.
+    Continue searching left using right = mid - 1.
+Last occurrence:
+    When target is found, save mid.
+    Continue searching right using left = mid + 1.
+If target is absent, return [-1, -1].
+Otherwise, return [first, last].
+Time Complexity: O(log n)
+Space Complexity: O(1)
+
+
