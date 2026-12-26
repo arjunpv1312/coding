@@ -516,3 +516,19 @@ Time Complexity: O(log n)
 Space Complexity: O(1)
 
 
+Problem: Search in Rotated Sorted Array II
+Pattern: Modified Binary Search
+Idea:
+Use binary search on a rotated array with duplicates.
+If nums[mid] equals target:
+    return True.
+If left, mid and right values are equal:
+    shrink both boundaries.
+Otherwise:
+    identify the sorted half.
+    search the half that may contain the target.
+Return False if target is not found.
+Time Complexity: O(n) worst case
+Space Complexity: O(1)
+
+
