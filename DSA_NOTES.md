@@ -532,3 +532,19 @@ Time Complexity: O(n) worst case
 Space Complexity: O(1)
 
 
+Problem: Find Minimum in Rotated Sorted Array
+Pattern: Modified Binary Search
+Idea:
+Use left and right pointers.
+While left < right:
+    Calculate mid = (left + right) // 2.
+    If nums[mid] > nums[right]:
+        Move left to mid + 1.
+    Else:
+        Move right to mid.
+When both pointers meet:
+    Return nums[left].
+Time Complexity: O(log n)
+Space Complexity: O(1)
+
+
