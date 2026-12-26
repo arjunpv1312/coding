@@ -79,3 +79,5 @@ DSA Pattern Tracker
 
 39. Search in Rotated Sorted Array II → Modified Binary Search
 
+40. Find Minimum in Rotated Sorted Array → Modified Binary Search
+
