@@ -81,3 +81,5 @@ DSA Pattern Tracker
 
 40. Find Minimum in Rotated Sorted Array → Modified Binary Search
 
+41. Find Peak Element → Binary Search
+
