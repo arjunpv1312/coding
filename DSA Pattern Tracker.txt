@@ -83,3 +83,5 @@ DSA Pattern Tracker
 
 41. Find Peak Element → Binary Search
 
+42. Single Element in a Sorted Array → Modified Binary Search
+
