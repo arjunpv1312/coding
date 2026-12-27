@@ -564,3 +564,20 @@ Time Complexity: O(log n)
 Space Complexity: O(1)
 
 
+Problem: Single Element in a Sorted Array
+Pattern: Modified Binary Search
+Idea:
+Use left and right pointers.
+While left < right:
+    Calculate mid and adjust it to an even index.
+    If nums[mid] == nums[mid + 1]:
+        The pair is valid.
+        Move left to mid + 2.
+    Else:
+        The single element is at mid or to its left.
+        Move right to mid.
+Return nums[left].
+Time Complexity: O(log n)
+Space Complexity: O(1)
+
+
