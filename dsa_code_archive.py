@@ -590,4 +590,3 @@ while left < right:
 
 return nums[left]
 
-
