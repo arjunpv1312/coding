@@ -548,3 +548,19 @@ Time Complexity: O(log n)
 Space Complexity: O(1)
 
 
+Problem: Find Peak Element
+Pattern: Binary Search
+Idea:
+Use left and right pointers.
+While left < right:
+    Calculate mid = (left + right) // 2.
+    If nums[mid] < nums[mid + 1]:
+        Move left to mid + 1.
+    Else:
+        Move right to mid.
+When both pointers meet:
+    Return left as the peak index.
+Time Complexity: O(log n)
+Space Complexity: O(1)
+
+
