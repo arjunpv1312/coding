@@ -85,5 +85,5 @@ DSA Pattern Tracker
 
 42. Single Element in a Sorted Array → Modified Binary Search
 
-43. Median of Two Sorted Arrays → Binary Search on Partition
+43. Median of Two Sorted Arrays → Binary Search on Partition (need to learn not studyed well)
 
