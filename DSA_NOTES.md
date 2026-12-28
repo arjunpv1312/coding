@@ -581,3 +581,25 @@ Time Complexity: O(log n)
 Space Complexity: O(1)
 
 
+Problem: Median of Two Sorted Arrays
+Pattern: Binary Search on Partition
+Idea:
+Perform binary search on the shorter array.
+Divide both arrays into left and right partitions.
+Use cut1 and cut2 to control the number of elements on the left.
+Find the four boundary values L1, R1, L2 and R2.
+Use negative or positive infinity for missing boundaries.
+If L1 <= R2 and L2 <= R1:
+    The partition is valid.
+    If total length is odd:
+        Return max(L1, L2).
+    Otherwise:
+        Return (max(L1, L2) + min(R1, R2)) / 2.
+If L1 > R2:
+    Move the first partition left.
+Otherwise:
+    Move the first partition right.
+Time Complexity: O(log(min(m, n) + 1))
+Space Complexity: O(1)
+
+
