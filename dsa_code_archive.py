@@ -168,9 +168,13 @@ result = []
 
 for interval in intervals:
 
-    if interval[1] < newIntervalresult.append(interval)
+    if interval[1] < newInterval[0]:
 
-    elif interval[0] > newIntervalresult.append(newInterval)
+        result.append(interval)
+
+    elif interval[0] > newInterval[1]:
+
+        result.append(newInterval)
 
         newInterval = interval
 
@@ -185,7 +189,8 @@ for interval in intervals:
             newInterval[1],
             interval[1]
         )
-    result.append(newInterval)
+
+result.append(newInterval)
 
 return result
 
