@@ -87,3 +87,5 @@ DSA Pattern Tracker
 
 43. Median of Two Sorted Arrays → Binary Search on Partition (need to learn not studyed well)
 
+44. Search a 2D Matrix → Binary Search (Virtual 1D Indexing)
+
