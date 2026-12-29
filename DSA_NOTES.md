@@ -603,3 +603,26 @@ Time Complexity: O(log(min(m, n) + 1))
 Space Complexity: O(1)
 
 
+Problem: 74. Search a 2D Matrix
+
+Pattern: Binary Search (Virtual 1D Indexing)
+
+Idea:
+Treat the sorted 2D matrix as a virtual 1D sorted array without flattening it.
+
+1. Find the number of rows (m) and columns (n).
+2. Initialise left = 0 and right = m*n - 1.
+3. Calculate mid using binary search.
+4. Convert mid into matrix coordinates:
+   row = mid // n
+   col = mid % n
+5. Compare matrix[row][col] with target.
+6. Return True if found.
+7. Otherwise, adjust the search boundaries.
+8. Return False if the target is absent.
+
+Time Complexity: O(log(m*n))
+
+Space Complexity: O(1)
+
+
