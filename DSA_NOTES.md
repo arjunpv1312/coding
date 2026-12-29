@@ -626,3 +626,24 @@ Time Complexity: O(log(m*n))
 Space Complexity: O(1)
 
 
+Problem: 240. Search a 2D Matrix II
+
+Pattern: Staircase Search (Matrix Elimination)
+
+Idea:
+Start from the top-right corner of the matrix.
+
+1. Calculate the number of rows (m) and columns (n).
+2. Initialise row = 0 and col = n - 1.
+3. Compare matrix[row][col] with target.
+4. If equal, return True.
+5. If greater, move left by decreasing col.
+6. If smaller, move down by increasing row.
+7. Continue while row < m and col >= 0.
+8. Return False if the target is not found.
+
+Time Complexity: O(m + n)
+
+Space Complexity: O(1)
+
+
