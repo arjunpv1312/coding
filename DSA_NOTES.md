@@ -647,3 +647,21 @@ Time Complexity: O(m + n)
 Space Complexity: O(1)
 
 
+Problem: 1901. Find a Peak Element II
+
+Pattern: Binary Search on Columns
+
+Idea:
+1. Select the middle column.
+2. Find the row containing its maximum element.
+3. Compare that element with its left and right neighbours.
+4. If greater than both, return [row, col].
+5. If the left neighbour is greater, search the left half.
+6. Otherwise, search the right half.
+7. Repeat until a peak is found.
+
+Time Complexity: O(m log n)
+
+Space Complexity: O(1)
+
+
