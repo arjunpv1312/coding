@@ -723,3 +723,34 @@ class Solution:
         return False
 
     
+# LeetCode 1901 - Find a Peak Element II
+
+class Solution:
+    def findPeakGrid(self, mat: list[list[int]]) -> listm = len(mat)
+        n = len(mat[0])
+
+        left = 0
+        right = n - 1
+
+        while left <= right:
+            mid = (left + right) // 2
+
+            maxRow = 0
+            for i in range(m):
+                if mat[i][mid] > mat[maxRow]maxRow = i
+
+            current = mat[maxRow][mid]
+
+            leftValue = mat[maxRow][mid - 1] if mid > 0 else -1
+            rightValue = mat[maxRow][mid + 1] if mid < n - 1 else -1
+
+            if current > leftValue and current > rightValue:
+                return [maxRow, mid]
+            elif leftValue > current:
+                right = mid - 1
+            else:
+                left = mid + 1
+
+        return [-1, -1]
+
+
