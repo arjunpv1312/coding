@@ -91,3 +91,5 @@ DSA Pattern Tracker
 
 45. Search a 2D Matrix II → Staircase Search (Matrix Elimination)
 
+46. Find a Peak Element II → Binary Search on Columns (Revision Needed)
+
