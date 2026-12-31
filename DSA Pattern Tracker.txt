@@ -99,3 +99,5 @@ DSA Pattern Tracker
 
 49. Largest Odd Number in String → Greedy (Right-to-Left Traversal)
 
+50. Isomorphic Strings → Hash Map (Bidirectional Mapping)
+
