@@ -93,3 +93,5 @@ DSA Pattern Tracker
 
 46. Find a Peak Element II → Binary Search on Columns (Revision Needed)
 
+47. Remove Outermost Parentheses → Depth Counter (Revision Needed)
+
