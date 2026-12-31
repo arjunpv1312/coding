@@ -665,3 +665,20 @@ Time Complexity: O(m log n)
 Space Complexity: O(1)
 
 
+Problem: 1021. Remove Outermost Parentheses
+
+Pattern: String Traversal (Depth Counter)
+
+Idea:
+1. Initialise an empty result list and depth = 0.
+2. Traverse each character.
+3. For '(', append only if depth > 0, then increase depth.
+4. For ')', decrease depth first, then append if depth > 0.
+5. This skips the outermost pair of each primitive group.
+6. Join the result list into a string.
+
+Time Complexity: O(n)
+
+Space Complexity: O(n)
+
+
