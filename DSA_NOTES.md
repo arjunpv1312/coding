@@ -713,3 +713,20 @@ Time Complexity: O(n)
 Space Complexity: O(1) auxiliary, excluding the returned substring.
 
 
+Problem: 205. Isomorphic Strings
+
+Pattern: Hash Map (Bidirectional Mapping)
+
+Idea:
+1. Create two dictionaries: mapST and mapTS.
+2. Traverse both strings simultaneously using zip().
+3. Check whether an existing mapping conflicts.
+4. Return False if either direction has a conflict.
+5. Otherwise, store both mappings.
+6. Return True if all character pairs are valid.
+
+Time Complexity: O(n)
+
+Space Complexity: O(1) for fixed ASCII character set.
+
+
