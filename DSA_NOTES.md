@@ -697,3 +697,19 @@ Time Complexity: O(n)
 Space Complexity: O(n)
 
 
+Problem: 1903. Largest Odd Number in String
+
+Pattern: Greedy (Right-to-Left Traversal)
+
+Idea:
+1. Traverse the string from right to left.
+2. Convert each digit character to an integer.
+3. Check whether the digit is odd using % 2 != 0.
+4. When the first odd digit is found, return the substring from index 0 through that digit.
+5. If no odd digit exists, return an empty string.
+
+Time Complexity: O(n)
+
+Space Complexity: O(1) auxiliary, excluding the returned substring.
+
+
