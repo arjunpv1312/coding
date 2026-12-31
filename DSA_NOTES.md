@@ -682,3 +682,18 @@ Time Complexity: O(n)
 Space Complexity: O(n)
 
 
+Problem: 151. Reverse Words in a String
+
+Pattern: String Manipulation
+
+Idea:
+1. Use split() to separate words and remove extra spaces.
+2. Reverse the order of words using reverse().
+3. Join the words with a single space using " ".join().
+4. Return the resulting string.
+
+Time Complexity: O(n)
+
+Space Complexity: O(n)
+
+
