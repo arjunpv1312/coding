@@ -95,3 +95,5 @@ DSA Pattern Tracker
 
 47. Remove Outermost Parentheses → Depth Counter (Revision Needed)
 
+48. Reverse Words in a String → String Manipulation (Split, Reverse, Join)
+
