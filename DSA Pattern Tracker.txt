@@ -103,3 +103,5 @@ DSA Pattern Tracker
 
 51. Sum of Two Integers → Bit Manipulation (XOR + AND + Carry)
 
+52. Rotate String → String Matching (Concatenation)
+
