@@ -743,3 +743,15 @@ Time Complexity: O(1)
 Space Complexity: O(1)
 
 
+Problem: 796. Rotate String
+Pattern: String Matching (Concatenation)
+Idea:
+1. Check whether s and goal have equal lengths.
+2. If lengths differ, return False.
+3. Concatenate s with itself.
+4. Every possible rotation of s appears in s + s.
+5. Return whether goal exists inside s + s.
+
+Time Complexity: O(n²) worst case for basic substring matching.
+Space Complexity: O(n)
+
