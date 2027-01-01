@@ -730,3 +730,16 @@ Time Complexity: O(n)
 Space Complexity: O(1) for fixed ASCII character set.
 
 
+Problem: 371. Sum of Two Integers
+Pattern: Bit Manipulation
+Idea:
+1. Use XOR (^) to add bits without carrying.
+2. Use AND (&) and left shift (<< 1) to calculate the carry.
+3. Apply a 32-bit mask to handle negative integers in Python.
+4. Repeat until the carry becomes zero.
+5. Convert the result to a signed integer if necessary.
+
+Time Complexity: O(1)
+Space Complexity: O(1)
+
+
