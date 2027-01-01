@@ -840,3 +840,21 @@ class Solution:
         return len(s) == len(goal) and goal in (s + s)
 
 
+# LeetCode 451 - Sort Characters By Frequency
+
+class Solution:
+    def frequencySort(self, s: str) -> str:
+        freq = {}
+
+        for ch in s:
+            freq[ch] = freq.get(ch, 0) + 1
+
+        ordered = sorted(freq.items(), key=lambda item: item[1], reverse=True)
+
+        result = []
+        for ch, count in ordered:
+            result.append(ch * count)
+
+        return "".join(result)
+
+
