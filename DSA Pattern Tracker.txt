@@ -101,3 +101,5 @@ DSA Pattern Tracker
 
 50. Isomorphic Strings → Hash Map (Bidirectional Mapping)
 
+51. Sum of Two Integers → Bit Manipulation (XOR + AND + Carry)
+
