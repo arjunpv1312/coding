@@ -756,3 +756,15 @@ Time Complexity: O(n²) worst case for basic substring matching.
 Space Complexity: O(n)
 
 
+Problem: 451. Sort Characters By Frequency
+Pattern: Hash Map + Frequency Sorting
+Idea:
+1. Count character frequencies using a dictionary.
+2. Sort character-frequency pairs by frequency in descending order.
+3. Repeat each character according to its frequency.
+4. Join the resulting strings and return the answer.
+
+Time Complexity: O(n + k log k), simplifies to O(n) for a fixed character set.
+Space Complexity: O(n + k), including output; O(n) for this problem.
+
+
