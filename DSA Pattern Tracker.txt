@@ -107,3 +107,5 @@ DSA Pattern Tracker
 
 53. Sort Characters By Frequency → Hash Map + Frequency Sorting
 
+54. Maximum Nesting Depth of the Parentheses → Depth Counter
+
