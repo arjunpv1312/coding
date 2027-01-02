@@ -768,3 +768,21 @@ Time Complexity: O(n + k log k), simplifies to O(n) for a fixed character set.
 Space Complexity: O(n + k), including output; O(n) for this problem.
 
 
+Problem: 1614. Maximum Nesting Depth of the Parentheses
+
+Pattern: String Traversal (Depth Counter)
+
+Idea:
+1. Initialise count = 0 and maxDepth = 0.
+2. Traverse each character in the string.
+3. Increase count when encountering '('.
+4. Decrease count when encountering ')'.
+5. Skip other characters.
+6. Update maxDepth whenever count exceeds the previous maximum.
+7. Return maxDepth.
+
+Time Complexity: O(n)
+
+Space Complexity: O(1)
+
+
