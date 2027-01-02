@@ -858,3 +858,24 @@ class Solution:
         return "".join(result)
 
 
+# LeetCode 1614 - Maximum Nesting Depth of the Parentheses
+
+class Solution:
+    def maxDepth(self, s: str) -> int:
+        count = 0
+        maxDepth = 0
+
+        for ch in s:
+            if ch == "(":
+                count += 1
+            elif ch == ")":
+                count -= 1
+            else:
+                continue
+
+            if maxDepth <= count:
+                maxDepth = count
+
+        return maxDepth
+
+
