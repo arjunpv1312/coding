@@ -786,3 +786,20 @@ Time Complexity: O(n)
 Space Complexity: O(1)
 
 
+Problem: 13. Roman to Integer
+
+Pattern: Hash Map + Conditional Addition/Subtraction
+
+Idea:
+1. Store Roman numeral values in a dictionary.
+2. Traverse the string from left to right.
+3. Retrieve the current symbol's value.
+4. If the current value is smaller than the next value, subtract it.
+5. Otherwise, add it.
+6. Return the total.
+
+Time Complexity: O(n)
+
+Space Complexity: O(1)
+
+
