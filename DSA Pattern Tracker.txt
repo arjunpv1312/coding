@@ -109,3 +109,5 @@ DSA Pattern Tracker
 
 54. Maximum Nesting Depth of the Parentheses → Depth Counter
 
+55. Roman to Integer → Hash Map + Conditional Addition/Subtraction
+
